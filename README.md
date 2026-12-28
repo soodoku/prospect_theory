@@ -2,7 +2,7 @@
 
 Replication materials, public data, and manuscript for an archival analysis of the Asian Disease Problem across five randomized survey experiments: a national area-probability panel (FFRISP, 2009), a volunteer panel that fielded nine versions of the problem (Luth, 2009), and three factorial experiments that ran an identical instrument (Stanford discovery, Stanford replication, and UCSB replication, 2018). Together they contribute 7,249 respondents and 23 independent gain-loss contrasts.
 
-The direction of the framing effect is a stable fact; its size is not. All 23 contrasts are positive, averaging 24.7 percentage points, enough to move roughly one respondent in four. The size tracks what the option descriptions leave unstated. Relative to each survey's original wording, fully stating the certain option removed more than half of the effect (18.1 points across the four surveys that fielded it), while reversing the order of the risky option's outcomes changed essentially nothing (1.3 points across all five surveys). The framing contrast also grows modestly with education (4.0 points per category, exploratory). Results are organized by manipulation, with the surveys as replications; every condition label, manipulation family, and design-factor code comes from one registry (`scripts/00_config.R`) that every exhibit and test consumes.
+The direction of the framing effect is a stable fact; its size is not. All 23 contrasts are positive, with an average gain-minus-loss difference of 24.7 percentage points in the share choosing certainty. Relative to each survey's original wording, fully stating the certain option reduced the contrast by an estimated 18.1 points (95% CI 5.0 to 31.2, four surveys). Reversing the order of the risky outcomes changed the contrast by −1.3 points (95% CI −7.8 to 5.3, five surveys). The framing contrast also grows modestly with education (4.0 points per category, exploratory). Results are organized by manipulation, with the surveys as replications; every condition label, manipulation family, and design-factor code comes from one registry (`scripts/00_config.R`) that every exhibit and test consumes.
 
 ## Data
 
@@ -27,7 +27,7 @@ Without the restricted sources, the runner skips the build and audit stages with
 
 ```text
 data/             Public respondent Parquet files, data contracts, source manifests
-data/wording/     Curated treatment text for every arm, graded by evidentiary status
+data/wording/     Treatment descriptions by arm, functional for 2018
 figs/             Generated figures
 lit/              Bibliography and literature evidence map
 logs/             Deterministic build logs
