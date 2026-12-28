@@ -18,8 +18,8 @@ This document records the estimands and decision rules used by the rebuilt pipel
 | Treatment | Random assignment to a gain or loss frame within a matched wording pair |
 | Outcome | Indicator for choosing the certain option |
 | Contrast | Gain-frame mean minus loss-frame mean, reported in percentage points |
-| Primary populations | Completed FFRISP probability-panel respondents with valid panel identifiers; completed Luth volunteer-panel respondents who passed the pre-treatment attention check |
-| Analysis time | Surveys fielded in 2009 |
+| 2009 populations | Completed FFRISP probability-panel respondents with valid panel identifiers; completed Luth volunteer-panel respondents who passed the pre-treatment attention check |
+| 2018 populations | Stanford discovery, Stanford replication and UCSB replication respondents with an observed first choice |
 | Main estimator | Unweighted difference in means, implemented as a linear probability model with HC2 standard errors |
 | Uncertainty | Two-sided 95 percent confidence interval |
 
@@ -55,6 +55,8 @@ The primary factorial model includes study indicators and all interactions among
 ## Archive-wide synthesis
 
 The separate `meta/` module pools the 11 valid 2009 wording contrasts and 12 Protzko factorial contrasts as risk differences. The primary model is random effects by REML with Knapp--Hartung inference; a fixed-effect model is a sensitivity analysis. The synthesis reports a confidence interval for the mean, a prediction interval, tau-squared, I-squared, and Cochran's Q. It describes this archive and is not a literature-wide meta-analysis.
+
+For each manipulation, we subtract the same survey's original-wording contrast from the manipulated contrast. The arms are disjoint, so we add the two sampling variances. We pool these changes separately by manipulation using the same random-effects method, with four surveys for balancing alone and five for risky-outcome order alone. Changes that share an original arm are correlated across rows.
 
 ## Exploratory moderation
 

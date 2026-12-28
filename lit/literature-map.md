@@ -2,7 +2,7 @@
 
 ## Scope and search record
 
-This map covers work needed to position the manuscript's two archival experiments. It is deliberately narrower than the full literature on framing: the target is risky-choice framing, especially the Asian Disease Problem (ADP), rather than attribute framing, goal framing, or generic gain/loss messaging.
+This map covers work needed to position the manuscript's five archival experiments. It is deliberately narrower than the full literature on framing: the target is risky-choice framing, especially the Asian Disease Problem (ADP), rather than attribute framing, goal framing, or generic gain/loss messaging.
 
 The search was updated through August 18, 2026. It began with the original papers, Kühberger's 1998 meta-analysis and 2023 systematic review, then used backward and forward citation searches and targeted searches for the manuscript's manipulations: complete and incomplete options, complements, quantifiers, descriptor valence, response and outcome order, probability, task context, online samples, and individual differences. Recent synthesis and forward-search results were checked through publisher, journal, PubMed, institutional-repository, or Crossref records. The DOI is the record key wherever one exists.
 
